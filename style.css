@@ -1,0 +1,212 @@
+/* ==========================
+   General
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background: #F8F6F2;
+    color: #333;
+    line-height: 1.9;
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero{
+    background: linear-gradient(180deg,#355E3B 0%,#497553 100%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px 25px;
+}
+
+.overlay {
+    max-width: 750px;
+}
+
+/* بسم الله */
+
+.bismillah{
+    font-family:"Aref Ruqaa", serif;
+    font-size:32px;
+    color:#E8D3A2;
+    margin-bottom:5px;
+    line-height:1;
+}
+
+.hero h1{
+    font-size:36px;
+    color:#E8D3A2;
+    margin:0;
+    line-height:1.1;
+}
+
+.hero h2{
+    font-size:20px;
+    color:white;
+    margin:5px 0;
+}
+
+.hero h3{
+    font-family:"Amiri", serif;
+    font-size:34px;
+    color:white;
+    margin:8px 0;
+    font-weight:700;
+}
+
+.ayah{
+    font-family:"Amiri", serif;
+    font-size:24px;
+    color:white;
+    margin:10px 0;
+    line-height:1.5;
+}
+
+.dua{
+    font-size:17px;
+    color:#F2F2F2;
+    margin-top:8px;
+}
+
+/* ==========================
+   Sections
+========================== */
+
+.section {
+    width: 90%;
+    max-width: 950px;
+    margin: 70px auto;
+}
+
+.section h2 {
+    text-align: center;
+    color: #355E3B;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #A98C5A;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.card p {
+    color: #666;
+    font-size: 18px;
+}
+
+/* ==========================
+   Footer
+========================== */
+
+footer {
+    background: #355E3B;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 80px;
+}
+
+footer p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.quran{
+    font-family: "Amiri", serif;
+    font-size: 28px;
+    text-align: center;
+    line-height: 1.8;
+    color: #222;
+    margin-bottom: 35px;
+}
+
+.surah-title{
+    font-family: "Amiri", serif;
+    font-size: 34px;
+    color: #355E3B;
+    text-align: center;
+    margin: 30px 0 15px;
+}
+
+
+.subtitle{
+    text-align:center;
+    color:#777;
+    font-size:18px;
+    margin-top:-20px;
+    margin-bottom:35px;
+}
+
+.dua-text,
+.dhikr{
+
+    font-family:"Amiri", serif;
+
+    font-size:28px;
+
+    line-height:2;
+
+    text-align:center;
+
+    color:#333;
+
+    padding:18px 0;
+
+}
+
+hr{
+
+    border:none;
+
+    border-top:1px solid #E5E5E5;
+
+    margin:15px 0;
+
+}
+
+.final-dua h2{
+    color:#355E3B;
+    margin-bottom:25px;
+}
+
+.final-text{
+    font-family:"Amiri", serif;
+    font-size:28px;
+    line-height:2;
+    text-align:center;
+    color:#333;
+}
